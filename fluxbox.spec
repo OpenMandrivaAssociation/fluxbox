@@ -75,8 +75,8 @@ Enable pulseaudio support.
 
 %prep
 %setup -q -a3
-%patch0 -p0 -b .pulseaudio
-%patch1 -p1 -b .compile~
+%patch 0 -p0 -b .pulseaudio
+%patch 1 -p1 -b .compile~
 #% patch2 -p1 -b .gcc43
 sed -i 's!AM_ICONV!!g' configure.ac
 libtoolize --force
